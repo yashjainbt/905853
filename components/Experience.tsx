@@ -89,7 +89,8 @@ export default function Experience() {
       <li key={bullet}>{bullet}</li>
     ))}
   </ul>
-              </article>
+  )}
+</article>
             ))}
           </div>
         </Reveal>
