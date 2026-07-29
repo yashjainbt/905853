@@ -1,10 +1,17 @@
 export const aboutContent = {
   paragraph1:
-    'I am a biotechnology engineer working at the intersection of experimental therapeutics, nanomaterial synthesis, and cancer research. My interests span targeted drug delivery strategies and the development of in vitro and in vivo models for preclinical evaluation. I am particularly motivated by translational questions—how carefully designed experimental systems can bridge mechanistic understanding with clinically meaningful and industry-ready outcomes.',
+    'I am currently pursuing an M.Tech. in Biomedical Devices at the Indian Institute of Technology (IIT) Indore, where I am expanding my expertise at the intersection of biotechnology, biomedical engineering, medical devices, and healthcare technologies. My academic focus is centered on developing interdisciplinary solutions that translate scientific knowledge into clinically relevant and impactful biomedical innovations.',
 
   paragraph2:
-    'My work is grounded in rigorous wet-lab experimentation, protocol optimization, and systematic data interpretation. Alongside research practice, I have developed an appreciation for regulatory frameworks, structured documentation, and quality-oriented thinking through corporate exposure. I approach scientific problems as interconnected systems, integrating experimental precision with analytical tools such as R and AI-assisted workflows to enhance reproducibility and clarity.',
+    'Previously, I completed my Bachelors degree in Biotechnology, which provided a strong foundation in molecular biology, cell biology, microbiology, biochemistry, and experimental research. This background has shaped my understanding of biological systems while preparing me to integrate engineering principles into modern biomedical applications.',
 
   paragraph3:
-    'Looking ahead, I aim to work in interdisciplinary environments where scientific boundaries are fluid and collaborative problem-solving drives innovation. I am continuously expanding my technical and conceptual toolkit, seeking to contribute meaningfully rather than superficially. Whether in academia, industry R&D, or regulatory-oriented roles, my focus remains on generating work that balances scientific depth, translational relevance, and long-term impact.'
+    'My research experience spans experimental oncology, targeted therapeutics, drug delivery systems, and preclinical research. I have worked on projects involving cell culture, cytotoxicity assessment, scientific literature analysis, experimental planning, and laboratory research, strengthening my ability to approach scientific problems with analytical rigor and evidence-based thinking.',
+  
+  paragraph4:
+    'In addition to academic research, I have gained industry experience in the medical device sector, working with quality management systems and regulatory documentation aligned with international standards such as ISO 13485 and the European Medical Device Regulation (EU MDR). This exposure has provided practical insight into the complete lifecycle of medical technologies, from research and development to quality assurance and regulatory compliance.',
+
+  paragraph5:
+    'As I continue my academic and professional journey, I aspire to contribute to the advancement of biomedical devices, healthcare technologies, and translational research by combining scientific inquiry, engineering principles, and regulatory excellence. I am particularly interested in interdisciplinary collaborations that bridge research, innovation, and real-world healthcare impact.'
+  
 };
