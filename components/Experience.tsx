@@ -6,7 +6,7 @@ type ExperienceBlock = {
   affiliation?: string;
   duration: string;
   project?: string;
-  bullets: string[];
+  bullets?: string[];
 };
 
 const experienceBlocks: ExperienceBlock[] = [
@@ -14,6 +14,7 @@ const experienceBlocks: ExperienceBlock[] = [
     role: 'M.Tech. Biomedical Devices',
     organization: 'Indian Institute of Technology Indore (IITI)',
     duration: '2026 – 2028',
+  
   },
   
   {
