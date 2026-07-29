@@ -10,6 +10,15 @@ type ExperienceBlock = {
 };
 
 const experienceBlocks: ExperienceBlock[] = [
+{
+    role: 'M.Tech. Biomedical Devices',
+    organization: 'Indian Institute of Technology Indore (IITI)',
+    duration: '2026 – 2028',
+    bullets: [
+      ''
+    ]
+  },
+  
   {
     role: 'B.Tech. Biotechnology',
     organization: 'Meerut Institute of Engineering and Technology',
