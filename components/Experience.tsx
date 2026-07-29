@@ -83,11 +83,12 @@ export default function Experience() {
                 {item.affiliation && <p className="text-sm text-base-muted">{item.affiliation}</p>}
                 <p className="mt-1 text-sm text-base-muted">{item.duration}</p>
                 {item.project && <p className="mt-3 text-sm text-base-muted">{item.project}</p>}
-                <ul className="mt-4 list-disc space-y-2 pl-5 text-base text-base-muted">
-                  {item.bullets.map((bullet) => (
-                    <li key={bullet}>{bullet}</li>
-                  ))}
-                </ul>
+                {item.bullets && item.bullets.length > 0 && (
+  <ul className="mt-4 list-disc space-y-2 pl-5 text-base text-base-muted">
+    {item.bullets.map((bullet) => (
+      <li key={bullet}>{bullet}</li>
+    ))}
+  </ul>
               </article>
             ))}
           </div>
