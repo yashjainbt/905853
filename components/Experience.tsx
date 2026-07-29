@@ -14,8 +14,33 @@ const experienceBlocks: ExperienceBlock[] = [
     role: 'M.Tech. Biomedical Devices',
     organization: 'Indian Institute of Technology Indore (IITI)',
     duration: '2026 – 2028',
+  },
+  
+  {
+    role: 'Junior Research Fellow (JRF)',
+    organization: 'Amity Institute of Biotechnology, Amity University, Noida',
+    duration: 'September 2025 – December 2025',
+    project:
+      'Project: EGFR-targeted Affimer recombinant proteins for siRNA/drug-loaded cubosomes in drug-resistant TNBC (ANRF-funded)',
     bullets: [
-      ''
+      'Designed experimental workflows for targeted therapeutic delivery systems and preclinical evaluation.',
+      'Conducted literature reviews to support experimental design and translational research planning.',
+      'Assisted in procurement and laboratory setup for in vitro and in vivo studies.',
+      'Prepared structured frameworks for experimental execution, data analysis, and scientific reporting.',
+      'Performed animal handling, including subcutaneous and tail vein injections, blood collection, and dissection procedures.'
+    ]
+  },
+
+  {
+    role: 'Quality Control Specialist',
+    organization: 'Consure Medical (QnQ Design & Development), New Delhi',
+    duration: 'March 2024 – June 2025',
+    bullets: [
+      'Managed ISO 13485-compliant documentation systems, including BOMs, DHRs, Document Change Authorizations, and Lot Release protocols.',
+      'Performed quality inspections and maintained First Article Inspection (FAI) reports to ensure manufacturing and regulatory adherence.',
+      'Supported post-market surveillance and supplier management activities, enhancing compliance with EU MDR standards.',
+      'Assisted in clinical evaluation data collection, literature review, and report preparation.',
+      'Participated in ISO 13485 recertification, EU MDR certification, and US FDA surveillance audits.'
     ]
   },
   
@@ -40,32 +65,7 @@ const experienceBlocks: ExperienceBlock[] = [
       'Assisted in analytical evaluation and data interpretation under supervised research guidance.'
     ]
   },
-  {
-    role: 'Quality Control Specialist',
-    organization: 'Consure Medical (QnQ Design & Development), New Delhi',
-    duration: 'March 2024 – June 2025',
-    bullets: [
-      'Managed ISO 13485-compliant documentation systems, including BOMs, DHRs, Document Change Authorizations, and Lot Release protocols.',
-      'Performed quality inspections and maintained First Article Inspection (FAI) reports to ensure manufacturing and regulatory adherence.',
-      'Supported post-market surveillance and supplier management activities, enhancing compliance with EU MDR standards.',
-      'Assisted in clinical evaluation data collection, literature review, and report preparation.',
-      'Participated in ISO 13485 recertification, EU MDR certification, and US FDA surveillance audits.'
-    ]
-  },
-  {
-    role: 'Junior Research Fellow (JRF)',
-    organization: 'Amity Institute of Biotechnology, Amity University, Noida',
-    duration: 'September 2025 – December 2025',
-    project:
-      'Project: EGFR-targeted Affimer recombinant proteins for siRNA/drug-loaded cubosomes in drug-resistant TNBC (ANRF-funded)',
-    bullets: [
-      'Designed experimental workflows for targeted therapeutic delivery systems and preclinical evaluation.',
-      'Conducted literature reviews to support experimental design and translational research planning.',
-      'Assisted in procurement and laboratory setup for in vitro and in vivo studies.',
-      'Prepared structured frameworks for experimental execution, data analysis, and scientific reporting.',
-      'Performed animal handling, including subcutaneous and tail vein injections, blood collection, and dissection procedures.'
-    ]
-  }
+  
 ];
 
 export default function Experience() {
