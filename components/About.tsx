@@ -11,6 +11,8 @@ export default function About() {
             <p className="text-justify">{aboutContent.paragraph1}</p>
             <p className="text-justify">{aboutContent.paragraph2}</p>
             <p className="text-justify">{aboutContent.paragraph3}</p>
+            <p className="text-justify">{aboutContent.paragraph4}</p>
+            <p className="text-justify">{aboutContent.paragraph5}</p>
           </div>
         </Reveal>
       </div>
