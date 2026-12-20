@@ -34,9 +34,9 @@ export default {
         subtleHover: 'var(--shadow-subtle-hover)'
       },
       fontFamily: {
-        heading: ['var(--font-poppins)', 'sans-serif'],
-        body: ['var(--font-inter)', 'sans-serif'],
-        serif: ['var(--font-lora)', 'serif']
+        heading: ['var(--font-Times New Roman)', 'sans-serif'],
+        body: ['var(--font-Times New Roman)', 'sans-serif'],
+        serif: ['var(--font-Times New Roman)', 'serif']
       },
       maxWidth: {
         container: '1200px'
