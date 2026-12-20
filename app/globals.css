@@ -11,6 +11,10 @@ body {
   @apply bg-base-bg text-base-text font-body antialiased;
 }
 
+body {
+  font-family: 'Times New Roman', Times, serif;
+}
+
 .section-container {
   @apply mx-auto max-w-container px-6 lg:px-8;
 }
