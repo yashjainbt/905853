@@ -8,13 +8,13 @@ export default function Hero() {
     <section id="home" className="section-spacing border-b border-base-border">
       <div className="section-container grid items-center gap-10 lg:grid-cols-12">
         <Reveal className="lg:col-span-8">
-          <p className="mb-3 text-2xl font-medium text-brand-accent">{heroContent.name}</p>
-          <h1 className="font-heading text-3xl font-bold leading-tight text-base-text md:text-3xl">
+          <p className="mb-4 text-2xl font-medium text-brand-accent">{heroContent.name}</p>
+          <h1 className="max-w-3xl font-heading text-4xl font-bold leading-[1.15] text-base-text md:text-4xl">
             {heroContent.primaryLine}
           </h1>
-          <p className="mt-5 max-w-3xl text-lg text-base-muted text-justify">{heroContent.supportingLine}</p>
-          <p className="mt-4 text-base text-base-muted text-justify">{heroContent.microStatement}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-justify">{heroContent.supportingLine}</p>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-base-muted text-justify">{heroContent.microStatement}</p>
+          <div className="mt-7 flex flex-wrap gap-3">
             <Link
               href="#projects-preview"
               className="focus-visible-ring rounded-sm bg-brand-accent px-5 py-3 text-sm font-medium text-white shadow-subtle transition-smooth duration-300 ease-out hover:bg-brand-accentHover"

@@ -1,53 +1,55 @@
+
 export const skills = [
   {
-    category: 'Experimental & Laboratory Techniques',
+    number: '01',
+    category: 'Biomedical Devices & Embedded Systems',
+    items: [
+      'Biomedical Device Prototyping',
+      'Embedded Systems Integration',
+      'Microcontroller Programming (Arduino)',
+    ],
+  },
+  {
+    number: '02',
+    category: 'Computational Modelling & Image Processing',
+    items: [
+      'COMSOL Multiphysics',
+      'MATLAB Programming',
+      'Digital Image Processing',
+      'Python Programming',
+    ],
+  },
+  {
+    number: '03',
+    category: 'Laboratory & Experimental Techniques',
     items: [
       'Cell Culture Maintenance',
-      'MTT Assay',
-      'Animal Handling (mice & rats)',
-      'In Vitro & In Vivo Studies',
-      'Aseptic Techniques',
-      'Good Laboratory Practices & Lab Etiquettes',
-      'Detailed Observation & Logical Thinking',
-      'Quick Learning Capability'
-    ]
-  },
-  {
-    category: 'Characterization & Instrumentation',
-    items: [
+      'Animal Handling (Mice and Rats)',
       'Spectrophotometry',
-      'Microscopy',
-      'Analytical Assays'
-    ]
+    ],
   },
   {
-    category: 'Data Analysis & Computational Tools',
+    number: '04',
+    category: 'Research Methods & Scientific Documentation',
     items: [
-      'R Language',
-      'GraphPad Prism',
-      'AI-Assisted Workflows',
-      'Statistical Analysis',
-      'Graphing and Visualization',
-      'MS Office'
-    ]
+      'Experimental Design',
+      'Protocol Development & Optimization',
+      'Literature Review & Analysis',
+      'Scientific Reporting',
+      'Research Documentation',
+    ],
   },
   {
-    category: 'Regulatory & Quality Systems',
+    number: '05',
+    category: 'Medical Device Quality & Regulatory',
     items: [
       'ISO 13485 Documentation',
       'EU MDR Compliance',
-      'Clinical Evaluation & Post-Market Surveillance',
-      'Supplier Management',
-      'Management & Organization Skills'
-    ]
-  },  
-  {
-    category: 'Research Workflow & Documentation',
-    items: [
-      'Protocol Development & Optimization',
-      'Literature Review & Analysis',
-      'Experimental Design',
-      'Scientific Reporting & Presentation'
-    ]
-  }
+      'Clinical Evaluation',
+      'Statistical Analysis',
+      'R Programming',
+      'GraphPad Prism',
+      'EndNote',
+    ],
+  },
 ] as const;

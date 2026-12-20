@@ -1,10 +1,12 @@
+
 export const heroContent = {
   name: 'Yash Jain',
-  primaryLine: `Biomedical Devices Researcher | Regulatory & Quality Systems Professional`,
+  primaryLine:
+    'Biomedical Researcher | Medical Device Quality & Regulatory Professional',
   supportingLine:
-    'Integrating biotechnology, biomedical devices, and translational research to develop impactful healthcare solutions.',
+    'Bridging biotechnology, biomedical engineering, and translational research in the development of healthcare technologies.',
   microStatement:
-    'Early-career researcher with a foundation in biotechnology and medical device quality systems, currently pursuing M.Tech in Biomedical Devices at IIT Indore while developing interdisciplinary solutions across biomedical engineering, translational research, and healthcare technologies.',
+    'Currently pursuing an M.Tech in Biomedical Devices at IIT Indore, with academic and professional experience spanning experimental research, medical-device quality systems, and interdisciplinary healthcare technology development.',
   primaryCTA: 'Projects',
-  secondaryCTA: 'Resume'
+  secondaryCTA: 'Resume',
 };
