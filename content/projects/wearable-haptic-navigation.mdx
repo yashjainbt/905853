@@ -1,0 +1,95 @@
+---
+title: "Wearable Haptic Depth Sensor and Spatial Orientation Aid for Visually Impaired"
+description: "A camera-based assistive navigation prototype integrating object detection, monocular depth estimation, hazard assessment and directional haptic feedback."
+date: "Aug to Dec 2026"
+tags:
+  - "Assistive Technology"
+  - "Computer Vision"
+  - "Depth Estimation"
+  - "Haptic Feedback"
+  - "Control Systems"
+---
+
+
+## Overview
+
+This academic engineering project focused on developing a wearable assistive navigation system to improve environmental awareness for visually impaired individuals. The prototype combines camera-based scene perception with directional vibration feedback to communicate potential obstacles.
+
+The system integrates object detection, monocular depth estimation, hazard assessment and proportional haptic control. A laptop performs the perception and decision-making tasks, while an Arduino UNO R4 Minima controls the vibration motors and indicator LEDs.
+
+## Problem Statement
+
+Visually impaired individuals may encounter obstacles and spatial navigation challenges while moving through unfamiliar environments. Conventional mobility aids primarily provide information about nearby obstacles and may not communicate their direction or relative urgency in a sufficiently intuitive manner.
+
+The project explored a wearable, camera-based approach capable of identifying environmental objects, estimating their relative depth and translating hazard information into directional haptic cues.
+
+## System Architecture
+
+The prototype was organised into four functional stages:
+
+1. **Visual acquisition:** A smartphone camera provides a live video stream of the surrounding environment.
+2. **Scene perception:** Object detection and monocular depth estimation are performed on the laptop.
+3. **Hazard assessment:** Detected objects are evaluated using estimated depth, spatial relevance and temporal changes.
+4. **Haptic feedback:** The resulting hazard information is translated into vibration commands sent to an Arduino-controlled actuator system.
+
+The hardware feedback assembly consists of three ERM vibration motors positioned to represent left, centre and right directional cues, with corresponding indicator LEDs.
+
+## Perception Pipeline
+
+The selected perception architecture uses YOLO26n for object detection and YOLO26n-depth for monocular depth estimation.
+
+Object detection identifies relevant environmental objects, while the depth-estimation branch provides relative depth information from the camera image.
+
+The perception outputs are combined to assess potential hazards. The system also considers changes in estimated distance over consecutive frames to investigate the approach of detected objects.
+
+The architecture is camera-based and does not use ultrasonic sensing in the final selected pipeline.
+
+## Haptic Control Strategy
+
+A proportional haptic controller was implemented to translate the calculated hazard score into vibration intensity.
+
+The control output follows:
+
+\[
+u_k = \operatorname{sat}_{[0,255]}(K_p R_k)
+\]
+
+where:
+
+- \(u_k\) is the motor PWM command.
+- \(K_p\) is the proportional gain.
+- \(R_k\) is the normalised hazard score.
+
+The resulting PWM command controls vibration intensity through the motor driver circuitry.
+
+A deadband, temporal smoothing and a hold period were incorporated to reduce rapid changes in feedback and prevent unnecessary motor flickering.
+
+The system also explored speed-adaptive look-ahead distance and time-to-collision estimation as components of hazard prioritisation.
+
+## Experimental Evaluation
+
+The prototype was evaluated using a live camera feed and controlled changes in the estimated distance of detected objects.
+
+A proportional controller was compared with a fixed-intensity ON/OFF threshold approach. The evaluation used a reference distance of 3 m, a proportional gain of 100 PWM/m and 70 recorded samples.
+
+The experiment examined how vibration intensity changed as the estimated object distance varied.
+
+The depth estimates were not independently validated against ground-truth physical distances. Therefore, the evaluation should be interpreted as a demonstration of the control response rather than a validated measurement of real-world obstacle distance.
+
+## Results and Limitations
+
+The proportional control approach demonstrated graded vibration responses rather than switching abruptly between fixed motor states.
+
+The prototype established an integrated workflow connecting visual perception, hazard assessment, embedded control and directional haptic feedback.
+
+Important limitations remain, including depth-estimation accuracy, processing latency, robustness under changing lighting conditions and the need for more extensive real-world testing.
+
+Further development would require quantitative validation of distance estimation, evaluation across different environments and systematic assessment of user interaction.
+
+## What I Learned
+
+- Integration of computer vision and embedded hardware.
+- Application of object detection and monocular depth estimation.
+- Development of proportional haptic feedback control.
+- Design of sensor-to-actuator processing pipelines.
+- Importance of latency, robustness and experimental validation in assistive medical technology.

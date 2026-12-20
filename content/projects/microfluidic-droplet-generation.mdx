@@ -1,0 +1,125 @@
+---
+title: "Acrylamide Droplet Generation Using a Flow-Focusing Microfluidic Device"
+description: "A COMSOL-based study of flow-focusing microfluidics for polyacrylamide precursor droplet generation and computational investigation of UV-induced crosslinking."
+date: "2026"
+tags:
+  - "Microfluidics"
+  - "COMSOL Multiphysics"
+  - "Droplet Generation"
+  - "Polyacrylamide"
+  - "UV Crosslinking"
+---
+
+## Overview
+
+This academic project focused on designing and computationally investigating a flow-focusing microfluidic device for generating polyacrylamide precursor droplets.
+
+The study explored the interaction between dispersed and continuous fluid phases, droplet formation at the flow-focusing junction and the effect of a downstream UV exposure region.
+
+COMSOL Multiphysics was used to investigate fluid velocity, pressure distribution, phase distribution and the computational representation of UV-induced crosslinking.
+
+## Problem Statement
+
+Microfluidic droplet generation provides a controlled approach for producing small-volume droplets with potentially useful applications in biomaterial synthesis, encapsulation and tissue engineering.
+
+The formation of uniform droplets depends on the interaction between fluid properties, flow rates, channel geometry and interfacial forces.
+
+The project aimed to investigate a flow-focusing configuration for generating polyacrylamide precursor droplets and explore how downstream UV exposure could influence their crosslinking behaviour.
+
+## Microfluidic Device Design
+
+A flow-focusing geometry was developed with three inlet channels and one outlet.
+
+The central inlet supplied the dispersed phase, consisting of an aqueous polyacrylamide precursor solution containing a photoinitiator.
+
+The two side inlets supplied the continuous water phase.
+
+The interaction between the two fluid phases at the central junction was investigated to understand droplet formation and subsequent transport through the outlet channel.
+
+## Material Properties and Boundary Conditions
+
+The computational model used the following parameters:
+
+| Parameter | Dispersed phase | Continuous phase |
+|---|---:|---:|
+| Fluid | Polyacrylamide precursor | Water |
+| Density | 1020 kg/m³ | 1000 kg/m³ |
+| Dynamic viscosity | 0.005 Pa·s | 8.90 × 10⁻⁴ Pa·s |
+| Inlet velocity | 0.005 m/s | 0.05 m/s per side inlet |
+
+Additional boundary conditions included:
+
+- Interfacial tension: 0.005 N/m.
+- Outlet pressure: 0 Pa.
+- Channel walls: No-slip boundary condition.
+
+These parameters were used as inputs to the computational model.
+
+## Droplet Formation and Flow Analysis
+
+The flow-focusing configuration was investigated using multiphase flow modelling.
+
+The dispersed precursor entered through the central inlet, while water entered through the two lateral inlets.
+
+The interaction between the phases at the junction produced the conditions required for droplet formation.
+
+The simulation was used to examine:
+
+- Velocity distribution within the channels.
+- Pressure distribution around the flow-focusing junction.
+- Volume fraction distribution of the fluid phases.
+- Droplet formation and transport through the outlet.
+
+## UV-Induced Crosslinking Model
+
+A downstream UV exposure region was incorporated into the computational design to investigate the crosslinking of the polyacrylamide precursor droplets.
+
+An effective photopolymerisation rate constant of 150 s⁻¹ was assumed for the computational model.
+
+The conversion variable was represented as:
+
+```text
+X = c_P / (c_A + c_P + ε)
+```
+
+where:
+
+- c_P represents polymer concentration.
+- c_A represents precursor concentration.
+- \(\varepsilon\) is a small numerical regularisation parameter.
+
+UV-on and UV-off conditions were considered to investigate the influence of the exposure region on the modelled conversion behaviour.
+
+## Simulation Results and Observations
+
+The COMSOL simulations provided velocity, pressure and phase-distribution outputs for the flow-focusing device.
+
+The equivalent droplet diameter changed from approximately 0.1555 mm to 0.1600 mm between the compared model conditions, representing an increase of approximately 2.9%.
+
+The corresponding aspect ratio changed from 1.07 to 1.83.
+
+These outputs were used to investigate changes in the predicted droplet geometry under the modelled conditions.
+
+The study demonstrated how flow conditions and the assumed downstream crosslinking process can be incorporated into a computational microfluidic framework.
+
+## Limitations and Future Directions
+
+The project investigated droplet formation and UV-induced crosslinking computationally. Experimental fabrication and biological validation of the resulting microgels were not established through this simulation.
+
+Future work could include:
+
+- Experimental verification of predicted droplet dimensions.
+- Investigation of different inlet flow-rate ratios.
+- Sensitivity analysis of interfacial tension and viscosity.
+- Calibration of UV reaction kinetics.
+- Experimental measurement of polymer conversion.
+- Investigation of droplet uniformity and reproducibility.
+
+## What I Learned
+
+- Design and modelling of flow-focusing microfluidic devices.
+- Multiphase flow simulation in COMSOL.
+- Influence of fluid properties and inlet conditions on droplet formation.
+- Application of boundary conditions in microfluidic simulations.
+- Computational representation of UV-induced crosslinking.
+- Importance of experimental validation in microfluidic biomaterial development.

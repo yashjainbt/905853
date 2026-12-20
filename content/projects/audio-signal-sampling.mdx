@@ -1,0 +1,151 @@
+---
+title: "Audio Signal Acquisition, Downsampling and Reconstruction"
+description: "A MATLAB-based signal processing study investigating the effects of reducing audio sampling frequency on signal representation, reconstruction and fidelity."
+date: "2026"
+tags:
+  - "Biomedical Signal Processing"
+  - "MATLAB"
+  - "Signal Acquisition"
+  - "Sampling"
+  - "Signal Reconstruction"
+---
+
+## Overview
+
+This academic signal processing project investigated the acquisition, sampling and reconstruction of audio signals using MATLAB.
+
+The study focused on understanding how reducing the sampling frequency affects the digital representation of an audio signal and how the resulting signal can be reconstructed for comparison with the original recording.
+
+The computational workflow included audio acquisition, downsampling, reconstruction, error analysis and time-domain and frequency-domain visualisation.
+
+## Problem Statement
+
+Continuous-time signals must be converted into discrete-time representations before they can be processed digitally.
+
+The sampling frequency determines how frequently the continuous signal is measured and therefore influences the amount of information available in its digital representation.
+
+Reducing the sampling frequency can decrease data requirements, but may also affect the representation of signal components and introduce reconstruction errors.
+
+The project investigated these effects through a practical audio acquisition and sampling experiment.
+
+## Audio Signal Acquisition
+
+A short mono audio recording was acquired and used as the original input signal.
+
+The recording was represented using:
+
+- Sampling frequency: 64 kHz.
+- Bit depth: 16-bit.
+- Number of channels: Mono.
+- Recording duration: Approximately 5 seconds.
+
+The acquired signal was stored as a digital audio file for subsequent processing.
+
+## Sampling and Downsampling
+
+The original audio signal was downsampled from 64 kHz to 16 kHz using MATLAB.
+
+The reduction in sampling frequency decreased the number of samples required to represent the recording.
+
+The downsampling process was implemented using MATLAB's `resample()` function, which performs the required resampling and filtering operations.
+
+The sampling-frequency relationship was:
+
+```text
+Original sampling frequency = 64,000 Hz
+Reduced sampling frequency = 16,000 Hz
+```
+
+The sampling frequency was therefore reduced by a factor of four.
+
+## Signal Reconstruction
+
+Following downsampling, the reduced-rate signal was reconstructed onto a 64 kHz time grid for comparison with the original recording.
+
+This enabled the two signals to be examined using a common time representation.
+
+The reconstructed signal was compared with the original recording to investigate differences introduced by the sampling and reconstruction process.
+
+## Error Analysis
+
+The difference between the original and reconstructed signals was evaluated using an error signal.
+
+The error was represented as:
+
+```text
+e[n] = x[n] - x_hat[n]
+```
+
+where:
+
+- X represents the original signal.
+- x_hat represents the reconstructed signal.
+- e represents the reconstruction error.
+
+Several quantitative measures were considered.
+
+**Mean Squared Error (MSE)**
+
+```text
+MSE = (1/N) × Σ e[n]²
+```
+
+**Root Mean Squared Error (RMSE)**
+
+```text
+RMSE = √MSE
+```
+
+**Signal-to-Noise Ratio (SNR)**
+
+```text
+SNR = 10 × log10(Σ x[n]² / Σ e[n]²)
+```
+
+These measures provide different perspectives on the difference between the original and reconstructed signals.
+
+## Time-Domain and Frequency-Domain Analysis
+
+The original and reconstructed signals were examined in both the time and frequency domains.
+
+Time-domain plots were used to compare waveform shapes and observe differences in signal amplitude and temporal representation.
+
+Frequency-domain analysis was performed using the Fast Fourier Transform (FFT) to examine the frequency components present in the original and reconstructed recordings.
+
+The error signal was also visualised to investigate the differences introduced during downsampling and reconstruction.
+
+The MATLAB workflow generated waveform plots, frequency-domain comparisons and error-signal visualisations.
+
+## Results and Observations
+
+The experiment established a practical workflow for acquiring audio, reducing its sampling frequency and reconstructing the resulting digital representation.
+
+The original 64 kHz recording and the 16 kHz downsampled representation were compared through waveform analysis, frequency-domain examination and reconstruction-error calculations.
+
+The resulting plots provided a basis for examining how sampling frequency influences signal representation and fidelity.
+
+The project focused on the processing workflow and comparative analysis rather than claiming a specific numerical improvement or degradation without verified measurement results.
+
+## Limitations and Future Directions
+
+The study focused on a single audio acquisition and downsampling workflow.
+
+Further investigation could include:
+
+- Testing multiple sampling frequencies.
+- Comparing different reconstruction methods.
+- Studying the influence of anti-aliasing filters.
+- Evaluating signal fidelity across different audio recordings.
+- Investigating the effects of quantisation and bit depth.
+- Extending the workflow to biomedical signals such as ECG and PPG.
+
+## What I Learned
+
+- Digital audio acquisition and sampling.
+- Practical implementation of downsampling in MATLAB.
+- Understanding of sampling-frequency reduction.
+- Signal reconstruction and comparison.
+- Time-domain and frequency-domain analysis.
+- Application of FFT for frequency analysis.
+- Quantitative evaluation using MSE, RMSE and SNR.
+- Importance of sampling and reconstruction quality in digital signal processing.

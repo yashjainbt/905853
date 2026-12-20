@@ -1,0 +1,137 @@
+---
+title: "Three-Dimensional Computational Modelling of Leaf Venation Architecture"
+description: "A MATLAB-based computational model reproducing branching leaf venation patterns using an auxin-inspired Space Colonization Algorithm within a three-dimensional leaf-shaped domain."
+date: "2026"
+tags:
+  - "MATLAB"
+  - "Computational Modelling"
+  - "Space Colonization Algorithm"
+  - "3D Modelling"
+  - "Biologically Inspired Algorithms"
+---
+
+## Overview
+
+This academic computational modelling project focused on recreating the branching architecture of leaf venation using a biologically inspired growth algorithm.
+
+A three-dimensional leaf-shaped domain was developed in MATLAB to represent the spatial region within which the vascular network could grow.
+
+The model used an auxin-inspired Space Colonization Algorithm to generate branching structures by iteratively connecting growth nodes towards distributed virtual attraction points.
+
+The objective was to reproduce a structured venation pattern with a central midvein and progressively branching secondary and smaller veins.
+
+## Problem Statement
+
+Leaf venation networks exhibit complex branching architectures that support the distribution of water and nutrients throughout leaf tissue.
+
+Reproducing these patterns computationally requires a growth model capable of generating spatially distributed branches while maintaining an overall leaf-shaped structure.
+
+The project investigated how biologically inspired attraction-based growth rules could be used to construct a three-dimensional branching venation network.
+
+## Three-Dimensional Leaf Domain
+
+A three-dimensional leaf-shaped computational domain was developed in MATLAB to define the permissible region for venation growth.
+
+The model began with an initial vascular structure containing a central midvein segment.
+
+Virtual attraction points were distributed throughout the leaf domain to represent spatial growth influences.
+
+These attraction points guided the development of the vascular network while the leaf domain provided geometric constraints on the branching structure.
+
+## Space Colonization Algorithm
+
+The main computational approach was based on the Space Colonization Algorithm.
+
+The algorithm used virtual attraction points to guide the progressive growth of vascular branches.
+
+The implementation followed an iterative process:
+
+1. Distribute virtual attraction points within the leaf-shaped domain.
+2. Identify the nearest vascular growth node for each attraction point.
+3. Assign attraction points to their corresponding nodes.
+4. Calculate the combined directional influence of assigned attraction points.
+5. Generate new vascular nodes in the resulting growth directions.
+6. Remove attraction points that enter the defined kill radius.
+7. Repeat the process until the growth conditions are satisfied.
+
+The directional growth process was based on the normalised combination of vectors pointing from vascular nodes towards their assigned attraction points.
+
+## Growth Constraints and Network Development
+
+Several constraints were incorporated to maintain a structured venation architecture.
+
+These included:
+
+- Attraction-point spacing.
+- Minimum spacing between vascular nodes.
+- Prevention of duplicate node formation.
+- Removal of attraction points within a defined kill radius.
+- Restrictions on growth within the leaf-shaped domain.
+- Gradual expansion of the leaf domain during development.
+
+These constraints helped regulate branching density and maintain the overall geometry of the developing vascular network.
+
+## Vascular Hierarchy and Murray's Law
+
+A hierarchical vascular structure was incorporated into the model.
+
+Murray's law was used as a basis for relating the radii of parent and daughter vessels:
+
+\[
+r_p^3=\sum_{i=1}^{n}r_i^3
+\]
+
+where:
+
+- \(r_p\) represents the parent vessel radius.
+- \(r_i\) represents the radius of each daughter vessel.
+- \(n\) represents the number of daughter branches.
+
+This relationship was used to establish a branching hierarchy with varying vessel radii.
+
+## Computational Implementation and Visualisation
+
+The complete growth procedure was implemented in MATLAB.
+
+The model generated three-dimensional vascular structures and corresponding top-view representations.
+
+The visual outputs were used to examine:
+
+- Overall leaf venation architecture.
+- Central and secondary vein development.
+- Spatial distribution of branching nodes.
+- Hierarchical variation in vessel radii.
+- Growth progression within the leaf domain.
+
+Simulation data and figures were also generated to support visual inspection of the resulting structures.
+
+## Results and Observations
+
+The computational model generated a three-dimensional leaf-shaped vascular network with a central vein and progressively branching structures.
+
+The attraction-based growth process allowed virtual attraction points to guide the development of new vascular nodes while the growth constraints maintained the overall spatial organisation.
+
+The resulting structures provided a computational representation of branching venation architecture.
+
+The model represents a biologically inspired approximation and does not establish experimentally validated leaf vascular development or fluid transport behaviour.
+
+## Limitations and Future Directions
+
+The model primarily focused on geometric and algorithmic reproduction of venation architecture.
+
+Further work could investigate:
+
+- Comparison with experimentally acquired leaf venation images.
+- Quantitative evaluation of branching density and network topology.
+- Sensitivity to attraction-point distribution and growth parameters.
+- Improved representation of leaf morphology.
+- Integration of fluid transport models within the generated vascular network.
+
+## What I Learned
+
+- Implementation of iterative computational growth algorithms.
+- Application of the Space Colonization Algorithm.
+- Three-dimensional geometry generation in MATLAB.
+- Development of branching network structures.
+- Application of Murray's law to hierarchical vessel radii.
+- Importance of geometric constraints in biologically inspired modelling.

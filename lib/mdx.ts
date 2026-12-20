@@ -1,7 +1,14 @@
 import fs from 'node:fs';
+import GithubSlugger from 'github-slugger';
 import path from 'node:path';
 import matter from 'gray-matter';
 import readingTime from 'reading-time';
+
+export type TableOfContentsItem = {
+  id: string;
+  title: string;
+  level: number;
+};
 
 export type MdxFrontmatter = {
   title: string;
@@ -55,4 +62,30 @@ export const getMdxEntryBySlug = (
 ): MdxEntry | null => {
   const entries = getMdxEntries(folder);
   return entries.find((entry) => entry.slug === slug) ?? null;
+};
+
+
+export const getTableOfContents = (
+  content: string
+): TableOfContentsItem[] => {
+  const slugger = new GithubSlugger();
+
+  return content
+    .split('\n')
+    .filter((line) => /^#{2,3}\s+/.test(line))
+    .map((line) => {
+      const match = line.match(/^(#{2,3})\s+(.+?)\s*#*\s*$/);
+
+      if (!match) return null;
+
+      const level = match[1].length;
+      const title = match[2].trim();
+
+      return {
+        id: slugger.slug(title),
+        title,
+        level,
+      };
+    })
+    .filter((item): item is TableOfContentsItem => item !== null);
 };

@@ -9,11 +9,9 @@ html {
 
 body {
   @apply bg-base-bg text-base-text font-body antialiased;
-}
-
-body {
   font-family: 'Times New Roman', Times, serif;
 }
+
 
 .section-container {
   @apply mx-auto max-w-container px-6 lg:px-8;
@@ -48,4 +46,26 @@ body {
 
 main {
   @apply pt-16;
+}
+
+/* Project case-study reading rhythm */
+.blog-prose h2,
+.blog-prose h3 {
+  scroll-margin-top: 7rem;
+}
+
+.blog-prose h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.blog-prose p,
+.blog-prose li {
+  line-height: 1.75;
+}
+
+.blog-prose ul,
+.blog-prose ol {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
 }

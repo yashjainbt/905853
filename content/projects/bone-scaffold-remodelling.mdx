@@ -1,0 +1,145 @@
+---
+title: "Computational Modelling of Bone Scaffold Remodelling"
+description: "A COMSOL-based multiphysics study of GelMA scaffold degradation, cellular interactions, nutrient transport and new bone-like matrix formation."
+date: "2026"
+tags:
+  - "Tissue Engineering"
+  - "COMSOL Multiphysics"
+  - "GelMA"
+  - "Biomaterials"
+  - "Computational Modelling"
+---
+
+## Overview
+
+This academic project focused on computationally modelling the remodelling of a biodegradable scaffold intended for bone tissue engineering.
+
+The study investigated the interaction between scaffold degradation, cellular activity, oxygen transport, enzyme distribution and the formation of new bone-like extracellular matrix.
+
+A coupled multiphysics framework was developed in COMSOL Multiphysics to investigate the spatial and temporal behaviour of these processes within a three-dimensional GelMA scaffold.
+
+## Problem Statement
+
+Bone tissue engineering requires scaffold materials that provide structural support while allowing cellular infiltration, nutrient transport and progressive replacement by newly formed tissue.
+
+The degradation of a scaffold must be coordinated with the formation of new extracellular matrix. If scaffold degradation and tissue formation occur at different rates, the developing structure may not maintain the desired mechanical and biological environment.
+
+The project aimed to investigate these interacting processes through computational modelling of scaffold degradation, cellular behaviour and transport phenomena.
+
+## Scaffold Geometry and Initial Conditions
+
+A three-dimensional cubic GelMA scaffold was considered.
+
+The initial geometry and material parameters included:
+
+- Scaffold dimensions: 10 × 10 × 10 mm.
+- Initial porosity: 0.80.
+- Initial polymer fraction: 0.20.
+- Material system: GelMA-based biodegradable scaffold.
+
+The model was developed to investigate the evolution of scaffold structure and tissue formation over a simulated period of 30 days.
+
+## Multiphysics Model Development
+
+The computational framework integrated several interacting physical and biological processes.
+
+**Porous media flow**
+
+Darcy's law was used to represent fluid transport through the porous scaffold:
+
+```text
+u = -(K / μ) ∇p
+```
+
+where \(K\) represents permeability, \(\mu\) is fluid viscosity and \(p\) is pressure.
+
+**Oxygen transport**
+
+Oxygen transport was modelled considering diffusion, fluid-mediated transport and cellular consumption.
+
+**Enzyme transport**
+
+The distribution of degradation-related enzymes was investigated through transport and reaction terms, including cellular secretion and enzyme inactivation.
+
+**Cellular populations**
+
+The model incorporated different cell populations:
+
+- Osteoblasts (n_OB)
+- Osteoclasts (n_OC)
+- Osteocytes (n_OY)
+- Endothelial cells (n_EC)
+
+These populations were included to represent different aspects of tissue formation, remodelling and vascular development.
+
+## Scaffold Degradation and Matrix Formation
+
+The reduction in scaffold network integrity was represented through a degradation model:
+
+```text
+dS_net/dt = -[k_h + (k_enz × E)/(K_E + E)] × S_net
+```
+
+where:
+
+- S_net represents scaffold network integrity.
+- \(k_h\) represents the hydrolytic degradation coefficient.
+- k_enz represents enzyme-mediated degradation.
+- \(E\) represents local enzyme concentration.
+- \(K_E\) represents the enzyme-related saturation constant.
+
+New bone-like extracellular matrix formation and resorption were represented through:
+
+```text
+dB_new/dt = k_form × n_OB × [O/(K_O + O)] × (1 - B_new)
+            - k_res × n_OC × B_new
+```
+
+where B_new represents newly formed bone-like matrix and O represents oxygen concentration.
+
+The model therefore linked cellular activity and local environmental conditions with scaffold degradation and matrix formation.
+
+## Simulation Workflow
+
+The simulation was organised into two major stages.
+
+**Stationary flow analysis**
+
+The initial flow field was established using porous media flow modelling.
+
+**Time-dependent multiphysics analysis**
+
+Transport and reaction processes were then investigated over a simulated period of 0–30 days.
+
+The coupled framework was used to examine spatial variations in oxygen and enzyme distributions, scaffold integrity and newly formed matrix.
+
+## Results and Observations
+
+The computational results demonstrated spatially heterogeneous distributions of oxygen and enzymes within the scaffold.
+
+The simulation also showed progressive reduction in scaffold network integrity alongside an increase in the modelled bone-like extracellular matrix.
+
+These observations illustrated how transport conditions and local cellular activity can influence the predicted remodelling behaviour of a biodegradable scaffold.
+
+The results represent computational predictions and should not be interpreted as experimentally validated biological outcomes.
+
+## Limitations and Future Directions
+
+The model provides a computational framework for investigating coupled scaffold degradation and tissue formation, but several aspects require further validation.
+
+Future work could include:
+
+- Experimental validation of GelMA degradation behaviour.
+- Validation of transport parameters and cellular reaction kinetics.
+- Investigation of different scaffold geometries and porosities.
+- Mechanical evaluation during scaffold degradation.
+- Comparison of predicted tissue formation with experimental observations.
+
+## What I Learned
+
+- Development of multiphysics models in COMSOL.
+- Application of Darcy's law to porous scaffold systems.
+- Modelling of diffusion, transport and reaction processes.
+- Understanding of scaffold degradation mechanisms.
+- Integration of cellular activity with computational tissue engineering models.
+- Importance of parameter selection and experimental validation in biological simulations.

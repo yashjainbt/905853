@@ -1,0 +1,176 @@
+---
+title: "Cross-Hospital Breast Cancer Histopathology Image Segmentation"
+description: "A deep-learning study investigating breast cancer tissue segmentation reliability across hospital datasets using stain normalisation, morphological feature extraction and dual-zoom image context."
+date: "2026"
+tags:
+  - "Biomedical Image Processing"
+  - "Deep Learning"
+  - "Histopathology"
+  - "U-Net"
+  - "Domain Generalisation"
+  - "Medical Imaging"
+---
+
+## Overview
+
+This academic project focused on developing and evaluating deep-learning approaches for breast cancer histopathology image segmentation, with particular emphasis on model reliability across different hospital imaging datasets.
+
+The study used the BEETLE dataset and investigated how differences in tissue staining, image acquisition and hospital-specific characteristics influence segmentation performance.
+
+A baseline U-Net architecture was evaluated alongside a proposed Dual-Zoom Morphology U-Net incorporating stain-related and morphological information from histopathology images.
+
+## Problem Statement
+
+Deep-learning models developed using histopathology images from one medical centre may experience reduced performance when evaluated on images obtained from another centre.
+
+Differences in staining protocols, scanners, tissue preparation and image characteristics can introduce domain shifts that affect segmentation reliability.
+
+The project investigated whether stain normalisation, morphological feature extraction and the integration of multiple image scales could improve segmentation performance across hospital datasets.
+
+## Dataset and Preprocessing
+
+The study used the BEETLE breast cancer histopathology dataset.
+
+The dataset included:
+
+- 641 overview records.
+- Images from eight clinical centres.
+- 490 dual-zoom patch triplets.
+- High-resolution 20× cellular images.
+- Corresponding 5× tissue-context images.
+- Pixel-level segmentation masks.
+
+The dataset was organised using patient-wise separation to reduce information leakage between training and evaluation data.
+
+RUMC and NKI data were used for training and validation, while SCH data were used as the independent test domain, containing 174 patches.
+
+The segmentation task considered four tissue classes:
+
+1. Other / stroma
+2. Ductal carcinoma in situ (DCIS)
+3. Invasive carcinoma
+4. Necrosis
+
+Background or ignored regions were excluded from the relevant evaluation.
+
+## Baseline Segmentation Model
+
+A U-Net-based segmentation architecture with a pretrained ResNet34 encoder was used as the baseline model.
+
+The baseline established a reference for evaluating the effects of stain normalisation and additional morphological information.
+
+Performance was assessed using class-wise and mean Dice scores on the independent SCH test domain.
+
+The baseline evaluation also helped identify differences in segmentation performance between tissue classes.
+
+## Stain Normalisation and Morphological Features
+
+The project investigated several image-processing approaches to address variations in histopathology staining.
+
+Stain-related characteristics were examined using features including:
+
+- Mean lightness.
+- Image contrast.
+- Mean saturation.
+- Haematoxylin-related information.
+- Eosin-related information.
+
+Different preprocessing strategies were investigated, including identity processing, optical-density alignment, Reinhard LAB normalisation, CLAHE and gamma correction.
+
+Morphological information was also incorporated through optical-density transformation and stain separation.
+
+The optical-density representation was calculated as:
+
+\[
+OD = -\ln\left(\frac{I+1}{256}\right)
+\]
+
+A fixed H&E stain matrix was used for stain separation, while white top-hat filtering was explored to extract additional morphological information.
+
+The resulting six-channel representation consisted of:
+
+- RGB image channels.
+- Haematoxylin channel.
+- Eosin channel.
+- White top-hat morphological channel.
+
+## Proposed Dual-Zoom Morphology U-Net
+
+A Dual-Zoom Morphology U-Net architecture was proposed to integrate cellular-scale information with wider tissue context.
+
+The architecture consisted of two processing branches:
+
+**High-resolution branch (20×):**
+
+A six-channel image representation was processed using a U-Net architecture with a pretrained ResNet34 encoder.
+
+**Low-resolution context branch (5×):**
+
+A wider tissue-context RGB image was processed using a ResNet18-based encoder.
+
+The features from both branches were integrated through gated fusion to combine cellular morphology with broader tissue organisation.
+
+The fused representation was passed through the segmentation decoder to generate pixel-level tissue predictions.
+
+This architecture was designed to investigate whether information from multiple image scales could improve cross-hospital segmentation reliability.
+
+## Experimental Evaluation
+
+The proposed approach was evaluated on the independent SCH test dataset.
+
+Mean Dice score was used to compare the segmentation performance of different preprocessing and model configurations.
+
+The evaluated configurations included the baseline model, fixed Reinhard normalisation, adaptive normalisation and the proposed full Dual-Zoom Morphology U-Net.
+
+The evaluation also considered class-wise performance to identify differences in segmentation reliability across tissue categories.
+
+## Results and Observations
+
+The following mean Dice scores were obtained on the SCH test domain:
+
+| Configuration | Mean Dice |
+|---|---:|
+| Baseline U-Net | 0.2722 |
+| Fixed Reinhard normalisation | 0.2941 |
+| Adaptive normalisation | 0.2393 |
+| Proposed full model | 0.3580 |
+
+The proposed model achieved an improvement of 8.58 percentage points over the baseline, corresponding to approximately 31.52% relative improvement.
+
+Class-wise Dice scores for the baseline and proposed full model were:
+
+| Tissue class | Baseline | Proposed model |
+|---|---:|---:|
+| Other / stroma | 0.3959 | 0.3443 |
+| DCIS | 0.5393 | 0.6403 |
+| Invasive carcinoma | 0.0000 | 0.0000 |
+| Necrosis | 0.1535 | 0.4473 |
+
+The proposed model improved DCIS and necrosis segmentation, while stroma performance decreased.
+
+Importantly, invasive carcinoma segmentation remained unsuccessful, with a Dice score of zero in both configurations.
+
+These findings indicate that improvements in aggregate segmentation performance did not translate into uniform improvements across all tissue classes.
+
+## Limitations and Future Directions
+
+The study highlighted several limitations:
+
+- Persistent difficulty in segmenting invasive carcinoma.
+- Reduced stroma segmentation performance in the proposed model.
+- Sensitivity to variations in staining and image acquisition.
+- Limited generalisation across independent hospital domains.
+
+Future work could investigate class-imbalance handling, improved feature representations, domain adaptation and more robust validation across additional clinical centres.
+
+Further investigation of invasive carcinoma segmentation is particularly important before considering the approach for clinical applications.
+
+## What I Learned
+
+- Application of deep learning to medical image segmentation.
+- Understanding of U-Net architectures and pretrained encoders.
+- Histopathology image preprocessing and stain normalisation.
+- Optical-density transformation and morphological feature extraction.
+- Importance of patient-wise data splitting and independent hospital evaluation.
+- Interpretation of class-wise segmentation metrics and error analysis.
+- Challenges associated with domain shift in medical imaging.
