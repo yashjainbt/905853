@@ -69,3 +69,27 @@ main {
   margin-top: 1rem;
   margin-bottom: 1.5rem;
 }
+
+.blog-prose img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2.5rem auto;
+  border-radius: 0.5rem;
+}
+
+.blog-prose figure {
+  margin: 2.5rem 0;
+}
+
+.blog-prose figure img {
+  margin: 0;
+}
+
+.blog-prose figcaption {
+  margin-top: 0.75rem;
+  color: var(--color-base-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: center;
+}

@@ -1,5 +1,3 @@
-
-import Image from 'next/image';
 import Link from 'next/link';
 import { projectConfig } from '@/lib/projects.config';
 import Reveal from '@/components/ui/Reveal';
@@ -33,13 +31,11 @@ export default function ProjectsPreview() {
                 className="group block rounded-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-4"
               >
                 <article className="card-surface h-full overflow-hidden transition-smooth duration-300 group-hover:-translate-y-1 group-hover:shadow-subtleHover">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-base-alt">
-                    <Image
+                  <div className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-base-alt p-4">
+                    <img
                       src={project.image}
                       alt={project.imageAlt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      className="block max-h-full max-w-full object-contain"
                     />
                   </div>
 

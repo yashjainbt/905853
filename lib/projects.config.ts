@@ -19,7 +19,7 @@ export const projectConfig: ProjectMeta[] = [
       'A camera-based assistive navigation prototype combining object detection, monocular depth estimation and directional haptic feedback for obstacle awareness.',
     tags: ['YOLO26', 'Depth Estimation', 'Haptic Feedback'],
     featured: true,
-    image: '/assets/images/projects/wearable-haptic-navigation.jpg',
+    image: '/assets/images/projects/wearable-haptic-navigation.webp',
     imageAlt: 'Wearable haptic navigation prototype and obstacle detection interface',
   },
   {
@@ -30,7 +30,7 @@ export const projectConfig: ProjectMeta[] = [
       'A deep-learning approach to segment breast cancer tissue regions and investigate segmentation reliability across different hospital imaging datasets.',
     tags: ['Deep Learning', 'U-Net', 'Histopathology'],
     featured: true,
-    image: '/assets/images/projects/histopathology-segmentation.jpg',
+    image: '/assets/images/projects/histopathology-segmentation.webp',
     imageAlt: 'Breast cancer histopathology segmentation comparison',
   },
   {
@@ -41,7 +41,7 @@ export const projectConfig: ProjectMeta[] = [
       'A computational study of biodegradable scaffold degradation, cellular activity, nutrient transport and new bone-like matrix formation.',
     tags: ['COMSOL', 'GelMA', 'Tissue Engineering'],
     featured: true,
-    image: '/assets/images/projects/bone-scaffold-remodelling.jpg',
+    image: '/assets/images/projects/gelma-degradation.gif',
     imageAlt: 'Three-dimensional bone scaffold geometry and simulation output',
   },
   {
@@ -52,7 +52,7 @@ export const projectConfig: ProjectMeta[] = [
       'A flow-focusing microfluidic simulation investigating polyacrylamide precursor droplet formation and UV-induced crosslinking.',
     tags: ['Microfluidics', 'COMSOL', 'Droplet Generation'],
     featured: true,
-    image: '/assets/images/projects/microfluidic-droplet-generation.jpg',
+    image: '/assets/images/projects/microfluidic-volume-fraction.gif',
     imageAlt: 'Flow-focusing microfluidic geometry and droplet simulation',
   },
   {
@@ -63,7 +63,7 @@ export const projectConfig: ProjectMeta[] = [
       'A MATLAB-based computational model recreating branching leaf venation architecture using a biologically inspired growth algorithm.',
     tags: ['MATLAB', '3D Modelling', 'Growth Algorithms'],
     featured: true,
-    image: '/assets/images/projects/leaf-venation-modelling.jpg',
+    image: '/assets/images/projects/leaf-venation-model.webp',
     imageAlt: 'Three-dimensional computational leaf venation model',
   },
   {
@@ -74,7 +74,7 @@ export const projectConfig: ProjectMeta[] = [
       'An investigation of audio sampling and reconstruction, examining how reducing sampling frequency affects signal representation and fidelity.',
     tags: ['MATLAB', 'Signal Processing', 'Sampling'],
     featured: true,
-    image: '/assets/images/projects/audio-signal-sampling.jpg',
+    image: '/assets/images/projects/audio-resampling-comparison.webp',
     imageAlt: 'Original and downsampled audio waveform comparison',
   },
   {
